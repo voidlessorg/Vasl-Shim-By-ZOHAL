@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn", "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Space Grotesk", "Vazirmatn", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-gold: #e5c280;
+  --color-gold-hover: #d2b070;
+  --color-terminal: #00e639;
+  --color-terminal-dim: #003907;
+  --color-terminal-bright: #00ff41;
+  --color-bg-dark: #131313;
+  --color-surface-dark: #1a1b1b;
+  --color-surface-bright: #2a2a2a;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #131313;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a2a2a;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e5c280;
+}
+
+/* Base Styles */
+html, body {
+  background-color: #131313;
+  color: #e4e2e1;
+  font-family: "Vazirmatn", sans-serif;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+.bg-dot-matrix {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.text-glow-gold {
+  text-shadow: 0 0 10px rgba(229, 194, 128, 0.2);
+}
+
+.text-glow-green {
+  text-shadow: 0 0 10px rgba(0, 230, 57, 0.3);
+}
+
+.glass {
+  background: rgba(19, 19, 19, 0.82);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Animations and Utilities */
+@keyframes pulse-slow {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 0.9; }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 3s infinite ease-in-out;
+}

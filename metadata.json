@@ -1,0 +1,6 @@
+{
+  "name": "Zohal Vaslshim",
+  "description": "Zohal Vaslshim (وصل شیم) - A digital activism and bypass methods blog with smart finder and tools download database.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
